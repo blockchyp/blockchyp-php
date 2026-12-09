@@ -40,9 +40,9 @@ to run a basic terminal transaction.
 
   use \BlockChyp\BlockChyp;
 
-  BlockChyp::setApiKey('SPBXTSDAQVFFX5MGQMUMIRINVI');
-  BlockChyp::setBearerToken('7BXBTBUPSL3BP7I6Z2CFU6H3WQ');
-  BlockChyp::setSigningKey('bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e');
+  BlockChyp::setApiKey('YOUR_API_KEY');
+  BlockChyp::setBearerToken('YOUR_BEARER_TOKEN');
+  BlockChyp::setSigningKey('YOUR_SIGNING_KEY');
 
   $request = [
     'test' => TRUE,
@@ -4958,9 +4958,9 @@ shown in the example below.
 {
  "gatewayHost": "https://api.blockchyp.com",
  "testGatewayHost": "https://test.blockchyp.com",
- "apiKey": "PZZNEFK7HFULCB3HTLA7HRQDJU",
- "bearerToken": "QUJCHIKNXOMSPGQ4QLT2UJX5DI",
- "signingKey": "f88a72d8bc0965f193abc7006bbffa240663c10e4d1dc3ba2f81e0ca10d359f5"
+ "apiKey": "YOUR_API_KEY",
+ "bearerToken": "YOUR_BEARER_TOKEN",
+ "signingKey": "YOUR_SIGNING_KEY"
 }
 ```
 
